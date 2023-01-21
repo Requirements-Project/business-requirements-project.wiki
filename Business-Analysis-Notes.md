@@ -23,6 +23,14 @@ Techniques used in this phase-
 
 
 ## 29148-2018 Sections
+> Stakeholder Requirements - Needs of users & other stakeholders
+
+This part identifies stakeholders for the software/system. The results of this stage should be
+- Goals of the system
+- Mission Profile
+- Operational Scenarios (normal use cases)
+- Operational Environment (weather, physical location/security, etc.)
+- etm.
 
 ## The Business Analysis Process
 First step, always orient yourself to the project. Even if it takes you a while to
