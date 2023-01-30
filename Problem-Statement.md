@@ -1,0 +1,3 @@
+> Note- This page is still a WIP
+# Problem Statement
+The goal of this project is to create a bot for Microsoft Teams that can help with interpersonal communication in the team by sending messages to team members when important changes are made in the channel. The success criteria for this project is an increase by at least half a star on a 5-star rating from team members responding to their engagement and communication in the channel.
